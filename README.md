@@ -2,7 +2,7 @@
   <a href="https://equipworks.org">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-      <img src="assets/banner-light.webp" width="100%" alt="Leo Song 宋云飞. I build free and open-source technology for churches, Christian ministries, and individuals. Convener of EquipWorks.">
+      <img src="assets/banner-light.webp" width="100%" alt="Leo Song 宋云飞. I build free and open-source technology for churches, Christian ministries, and individuals. Forward Deployed Engineer and founder of EquipWorks.">
     </picture>
   </a>
 </p>
@@ -15,7 +15,7 @@
   <a href="https://www.linkedin.com/in/leoyunfeisong/">LinkedIn</a>
 </p>
 
-I am the convener of [**EquipWorks**](https://equipworks.org), an AI-native Christian technology ministry, now in formation. Its mission is to equip churches, Christian ministries, and individuals with practical, reliable, free and open-source technology.
+I am a Forward Deployed Engineer serving God’s Kingdom, and the founder of [**EquipWorks**](https://equipworks.org), an AI-native Christian technology ministry, now in formation. Its mission is to equip churches, Christian ministries, and individuals with practical, reliable, free and open-source technology.
 
 Behind the work are more than a decade of church technology ministry, a professional background in AI governance, AI security, and technology, and theological studies at Dallas Theological Seminary.
 
@@ -53,7 +53,7 @@ Behind the work are more than a decade of church technology ministry, a professi
 <summary><b>中文介绍</b></summary>
 <br>
 
-我是 [**EquipWorks**](https://equipworks.org/cn) 的召集人。EquipWorks 是一个以 AI 为原生开发方式的基督教技术事工，目前仍在筹建中。它的使命，是通过实用、可靠的免费和开源技术装备教会、基督教事工及个人。
+我是一名前线部署工程师（FDE），专注服事神的国度，也是 [**EquipWorks**](https://equipworks.org/cn) 的召集人。EquipWorks 是一个以 AI 为原生开发方式的基督教技术事工，目前仍在筹建中。它的使命，是通过实用、可靠的免费和开源技术装备教会、基督教事工及个人。
 
 我有十多年教会科技事奉经验，专业背景包括 AI 治理、AI 安全与技术工作，并在达拉斯神学院继续接受神学装备。
 
